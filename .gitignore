@@ -1,2 +1,5 @@
 __pycache__/
 *.py[cod]
+scheduled_messages.json
+config.bat
+node_modules
